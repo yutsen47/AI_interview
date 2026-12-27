@@ -8,6 +8,7 @@ const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 
 menuButton?.addEventListener('click', () => {
+    if (!nav) return;
     const isOpen = nav.classList.toggle('open');
 
     menuButton.setAttribute('aria-expanded', String(isOpen));
@@ -24,22 +25,27 @@ nav?.querySelectorAll('a').forEach(link => {
 
 
 // 2. 區塊捲動顯示動畫
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-
-            observer.unobserve(entry.target);
-        }
+if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12
     });
-}, {
-    threshold: 0.12
-});
 
-// 監聽所有具有 reveal class 的元素
-document.querySelectorAll('.reveal').forEach(el => {
-    observer.observe(el);
-});
+    // 監聽所有具有 reveal class 的元素
+    document.querySelectorAll('.reveal').forEach(el => {
+        observer.observe(el);
+    });
+} else {
+    document.querySelectorAll('.reveal').forEach(el => {
+        el.classList.add('visible');
+    });
+}
 
 
 // 3. 裝飾性語音波形
@@ -83,7 +89,7 @@ document.querySelectorAll('.mini-wave').forEach(wave => {
 // 5. 桌面版滑鼠光暈效果
 const glow = document.querySelector('.cursor-glow');
 
-if (glow && window.matchMedia('(pointer:fine)').matches) {
+if (glow && window.matchMedia && window.matchMedia('(pointer:fine)').matches) {
     window.addEventListener('pointermove', event => {
         glow.style.left = `${event.clientX}px`;
         glow.style.top = `${event.clientY}px`;

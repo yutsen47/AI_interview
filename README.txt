@@ -1,14 +1,20 @@
 # SHIKISO 識相｜AI Interview 展示網站
 
 ## 開啟方式
-1. 解壓縮 `shikiso_showcase.zip`。
-2. 使用瀏覽器開啟 `index.html` 即可預覽。
-3. 若要修改內容，主要編輯：
-   - `index.html`：網站文字與區塊結構
-   - `style.css`：配色、排版、動畫與 RWD
-   - `script.js`：導覽列、捲動進場與視覺互動
+直接以瀏覽器開啟 index.html，並可由共用導覽列切換五個頁面。
+
+## 頁面
+- index.html：專題簡介、專題緣起、特色及待補貢獻內容
+- team.html：六位組員介紹與待補欄位
+- system01.html：系統首頁及主要操作介面截圖版位
+- system02.html：四階段面試流程及原有功能說明
+- system03.html：能力分析報告說明與介面示意
+
+## 資料夾
+- css/style.css：全站樣式、動畫與 RWD
+- js/script.js：手機選單、捲動進場、裝飾波形與滑鼠光暈
+- assets/images/team/：組員照片
+- assets/images/system/：系統畫面截圖
 
 ## 注意
-- 本網站為專題形象展示頁，不會連接正式面試系統或呼叫 AI API。
-- 能力報告區的長條數值是介面示意，不代表實際面試評分。
-- Google Fonts 需有網路連線；若離線，會使用系統備援字體。
+網站是專題展示頁，不連接正式面試系統或呼叫 AI API。能力分析面板的 SAMPLE VIEW 數值與圖表為介面示意，不代表真實面試評分。學術界及實務界貢獻、組員個人資料與系統截圖尚待提供。Google Fonts 需網路連線，離線時使用系統備援字體。
