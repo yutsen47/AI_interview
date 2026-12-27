@@ -6,6 +6,17 @@
 // 1. 手機版導覽列選單
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
+const topbar = document.querySelector('.topbar');
+
+const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+
+nav?.querySelectorAll('a[href]').forEach(link => {
+    const targetPage = new URL(link.href, window.location.href).pathname.split('/').pop() || 'index.html';
+
+    if (targetPage === currentPage) {
+        link.setAttribute('aria-current', 'page');
+    }
+});
 
 menuButton?.addEventListener('click', () => {
     if (!nav) return;
@@ -23,9 +34,36 @@ nav?.querySelectorAll('a').forEach(link => {
     });
 });
 
+if (topbar) {
+    let scrollUpdatePending = false;
+
+    const updateTopbar = () => {
+        topbar.classList.toggle('scrolled', window.scrollY > 12);
+        scrollUpdatePending = false;
+    };
+
+    window.addEventListener('scroll', () => {
+        if (!scrollUpdatePending) {
+            window.requestAnimationFrame(updateTopbar);
+            scrollUpdatePending = true;
+        }
+    }, { passive: true });
+
+    updateTopbar();
+}
+
 
 // 2. 區塊捲動顯示動畫
-if ('IntersectionObserver' in window) {
+const revealItems = document.querySelectorAll('.reveal');
+const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealItems.forEach(el => {
+        el.classList.add('visible');
+    });
+} else {
+    document.documentElement.classList.add('js-ready');
+
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -38,12 +76,8 @@ if ('IntersectionObserver' in window) {
     });
 
     // 監聽所有具有 reveal class 的元素
-    document.querySelectorAll('.reveal').forEach(el => {
+    revealItems.forEach(el => {
         observer.observe(el);
-    });
-} else {
-    document.querySelectorAll('.reveal').forEach(el => {
-        el.classList.add('visible');
     });
 }
 
