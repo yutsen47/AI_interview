@@ -307,6 +307,10 @@ main > section:not(.hero, .page-intro), .chapter > section {
     padding-block: calc(var(--section-space) / 2);
 }
 main { padding-bottom: calc(var(--section-space) / 2); }
+.system-page {
+    --section-space: clamp(48px, 5vw, 72px);
+    --media-gap: 24px;
+}
 .page-intro { padding-top: 132px; padding-bottom: 24px; }
 .section-kicker, .label { display: block; margin-bottom: 14px; }
 .label, .chapter-title { font-size: 15px; color: var(--gold-bright); letter-spacing: 2px; }
@@ -327,17 +331,26 @@ main { padding-bottom: calc(var(--section-space) / 2); }
     background: linear-gradient(90deg, var(--gold), transparent);
     margin-top: 30px;
 }
-.split { grid-template-columns: minmax(0, 4fr) minmax(0, 6fr); }
+.split {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+    gap: clamp(24px, 3vw, 48px);
+}
 .reverse { grid-template-columns: minmax(0, 6fr) minmax(0, 4fr); }
 .reverse .media { grid-area: 1 / 1; }
 .portrait { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 1001px) {
+    .portrait, .flow {
+        grid-template-columns: minmax(0, 550px) minmax(0, 480px);
+        justify-content: center;
+    }
+}
 .chapter-title { padding-top: 32px; font-weight: 700; }
 .chapter-title span { color: var(--gold); margin-right: 12px; }
 .chapter-title::after { content: ""; display: block; margin-top: 12px; height: 1px; background: var(--line-gold); }
 
-/* 靜態圖片，保留自然比例與下方圖說 */
+/* 展示圖片，保留自然比例與下方圖說 */
 .media { text-align: center; min-width: 0; }
-section:not(.split) > .media { margin-top: 36px; }
+section:not(.split) > .media { margin-top: var(--media-gap, 36px); }
 .static-figure { display: block; max-width: 1120px; width: 100%; margin-inline: auto; }
 .hero-visual {
     width: min(100%, 440px);
@@ -359,8 +372,46 @@ section:not(.split) > .media { margin-top: 36px; }
 }
 figcaption { text-align: center; font-size: 16px; color: #ccc; margin-top: 14px; }
 figcaption strong { display: block; color: var(--gold-bright); font-size: 18px; }
+
+/* 以下緣為放大基準，讓圖說保持原位。 */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .static-figure {
+        --zoom: 1.15;
+        container-type: inline-size;
+    }
+    #architecture .static-figure { --zoom: 1.2; }
+    .photo { --zoom: 1.08; }
+    .static-figure img, .photo img {
+        transition: transform .35s ease-in-out, box-shadow .35s ease-in-out;
+    }
+    .static-figure img {
+        position: relative;
+        pointer-events: auto;
+        transform-origin: center bottom;
+        /* 窄視窗預留捲軸和邊框空間，避免放大後超出可視範圍。 */
+        --fit: max(1, tan(atan2(100vw - 28px, 100cqw)));
+    }
+    .static-figure img:hover, .photo:hover img {
+        z-index: 3;
+        transform: scale(min(var(--zoom), var(--fit, var(--zoom))));
+        box-shadow: 0 8px 28px rgba(212, 175, 55, .16);
+    }
+    .static-figure:has(img:hover) { position: relative; z-index: 3; }
+    @media (min-width: 721px) {
+        .split .static-figure img, .grid:not(.ability-reports) .static-figure:last-child img {
+            transform-origin: right bottom;
+        }
+        .reverse .static-figure img, .grid:not(.ability-reports) .static-figure:first-child img {
+            transform-origin: left bottom;
+        }
+    }
+    @media (min-width: 1001px) {
+        .ability-reports .static-figure:first-child img { transform-origin: left bottom; }
+        .ability-reports .static-figure:last-child img { transform-origin: right bottom; }
+    }
+}
 .media > a:not(.button) { display: inline-block; margin-top: 14px; color: var(--gold-bright); }
-.auth .grid, .settings .grid { max-width: 900px; margin-inline: auto; }
+.auth .grid { max-width: 900px; margin-inline: auto; }
 .auth .static-figure { max-width: 370px; }
 .portrait .static-figure { max-width: 430px; }
 .flow .static-figure { max-width: 360px; }
@@ -459,6 +510,7 @@ figcaption strong { display: block; color: var(--gold-bright); font-size: 18px; 
 }
 
 .photo {
+    overflow: hidden;
     aspect-ratio: 4 / 5;
     min-height: 0;
     display: grid;
@@ -470,6 +522,7 @@ figcaption strong { display: block; color: var(--gold-bright); font-size: 18px; 
     border-radius: 12px;
     background: radial-gradient(circle at 50% 35%, rgba(212, 175, 55, .12), var(--bg-secondary) 68%);
 }
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .photo, dt { font-size: 16px; }
 .details { min-width: 0; }
 .details h2 { margin: 6px 0 12px; }
@@ -535,7 +588,8 @@ dl > div:nth-child(n+3) { display: block; border-top: 1px solid var(--line-gold)
     .nav { gap: 12px; font-size: 15px; }
     .hero { min-height: 650px; gap: 24px; }
     .hero h1 { font-size: clamp(42px, 5vw, 52px); }
-    .section-heading, .split { gap: 30px; }
+    .section-heading { gap: 30px; }
+    .ability-reports { grid-template-columns: minmax(0, 1fr); }
     .cols-4, .flow-line { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .flow-line:before { display: none; }
     .member { grid-template-columns: 104px minmax(0, 1fr); gap: 14px; }

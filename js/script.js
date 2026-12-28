@@ -8,10 +8,15 @@ const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 const topbar = document.querySelector('.topbar');
 
-const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+function pageName(pathname) {
+    const file = pathname.split('/').pop();
+    return file || 'index.html';
+}
+
+const currentPage = pageName(window.location.pathname);
 
 nav?.querySelectorAll('a[href]').forEach(link => {
-    const targetPage = new URL(link.href, window.location.href).pathname.split('/').pop() || 'index.html';
+    const targetPage = pageName(new URL(link.href).pathname);
 
     if (targetPage === currentPage) {
         link.setAttribute('aria-current', 'page');
