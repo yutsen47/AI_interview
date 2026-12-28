@@ -15,7 +15,7 @@ document.querySelectorAll('[data-select-job]').forEach((button) => {
             selectedJob.value = button.dataset.selectJob;
         }
         if (status) {
-            status.textContent = '已選擇示意職缺；此展示不會建立應徵資料。';
+            status.textContent = '已選擇示意職缺，本次操作不會建立應徵資料。';
         }
     });
 });
@@ -26,7 +26,7 @@ if (resumeInput) {
         const fileLabel = document.querySelector('[data-resume-name]');
         const file = resumeInput.files && resumeInput.files[0];
         if (fileLabel) {
-            fileLabel.textContent = file ? `已選擇：${file.name}（僅本機展示，不會上傳）` : '尚未選擇履歷';
+            fileLabel.textContent = file ? `已選擇：${file.name}（僅在本機展示，不會上傳）` : '尚未選擇履歷';
         }
     });
 }
@@ -39,7 +39,7 @@ if (candidateForm) {
         const selectedJob = document.querySelector('[data-selected-job]');
         if (status) {
             status.textContent = selectedJob && selectedJob.value !== '請從職缺列表選擇'
-                ? '準備流程示意完成；下一步為閱讀面試資料同意內容。未啟動實際面試。'
+                ? '準備流程示意完成。下一步為閱讀面試資料授權同意；本頁未啟動實際面試。'
                 : '請先從職缺列表選擇示意職缺。';
         }
     });
@@ -57,10 +57,10 @@ document.querySelectorAll('[data-language]').forEach((button) => {
         if (aiTurn && candidateTurn) {
             const english = button.dataset.language === 'en-US';
             aiTurn.textContent = english
-                ? 'Could you share an example of how you worked with a team to solve a problem?'
+                ? '可以分享一次您如何與團隊合作並解決問題的經驗嗎？'
                 : '可以分享一次你如何和團隊合作，並解決遇到的問題嗎？';
             candidateTurn.textContent = english
-                ? 'I worked with design and engineering partners to clarify the requirements and divide the work.'
+                ? '我曾與設計及工程夥伴一起釐清需求並分配工作項目。'
                 : '我曾在專案中和設計、工程夥伴一起整理需求，再拆分工作項目。';
         }
     });
@@ -80,12 +80,12 @@ const updateObservationState = () => {
     const cameraButton = document.querySelector('[data-toggle-state="camera"]');
     const cameraOn = cameraButton && cameraButton.getAttribute('aria-pressed') === 'true';
     const message = !observationConsent.checked
-        ? '未另行同意，未啟動觀察（示意）'
+        ? '尚未另外同意，因此未啟動觀察。'
         : observationStopped
-            ? '已停止觀察（示意）'
+            ? '已停止觀察。'
             : !cameraOn
-                ? '鏡頭關閉，已暫停取樣（示意）'
-                : '觀察中（示意；未實際取樣）';
+                ? '攝影機已關閉，已暫停取樣。'
+                : '目前僅示意觀察狀態，未進行實際取樣。';
 
     observationLabel.textContent = message;
     observationState.classList.toggle('is-paused', !observationConsent.checked || observationStopped || !cameraOn);
@@ -116,7 +116,7 @@ document.querySelectorAll('[data-stop-observation]').forEach((button) => {
     button.addEventListener('click', () => {
         observationStopped = true;
         button.setAttribute('aria-pressed', 'true');
-        button.textContent = '已停止觀察（示意）';
+        button.textContent = '已停止觀察';
         updateObservationState();
     });
 });
@@ -125,9 +125,9 @@ const endSession = document.querySelector('[data-end-session]');
 if (endSession) {
     const states = ['ended', 'processing', 'complete'];
     const messages = {
-        ended: '面試結束（示意）。實際流程會保存錄影（如有）並整理分析資料。',
-        processing: '報告處理中（示意）：影片保存與 AI 分析完成後，系統再儲存報告。',
-        complete: '面試完成提示（示意）。本頁沒有保存實際資料。',
+        ended: '已示意結束面試。實際流程可能依授權保存錄影及分析資料。',
+        processing: '報告處理示意：完成媒體保存及 AI 分析後再儲存報告。',
+        complete: '面試完成示意。本頁未保存任何實際資料。',
     };
     let current = -1;
     endSession.addEventListener('click', () => {
@@ -140,7 +140,7 @@ if (endSession) {
         if (message) {
             message.textContent = messages[state];
         }
-        endSession.textContent = current === states.length - 1 ? '已完成（示意）' : '下一狀態（示意）';
+        endSession.textContent = current === states.length - 1 ? '完成示意' : '下一階段示意';
     });
 }
 
@@ -205,7 +205,7 @@ document.querySelectorAll('.demo-action').forEach((button) => {
     button.addEventListener('click', () => {
         const message = document.querySelector('[data-demo-notice]');
         if (message) {
-            message.textContent = '此為展示介面；操作未連接資料庫或後端。';
+            message.textContent = '此為展示介面，本操作未連接資料庫或後端。';
             message.hidden = false;
         }
     });

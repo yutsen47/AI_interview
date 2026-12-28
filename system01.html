@@ -1,133 +1,146 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="SHIKISO 系統首頁與操作介面展示版位。">
-  <title>系統首頁與操作介面｜SHIKISO 識相 AI Interview</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="index.html" aria-label="SHIKISO 專題首頁"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI INTERVIEW</small></span></a>
-    <button class="menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="主要導覽">
-      <a href="index.html">專題簡介</a>
-      <a href="team.html">組員介紹</a>
-      <a href="system01.html">系統首頁</a>
-      <a href="system02.html">面試流程</a>
-      <a href="system03.html">結果分析</a>
-    </nav>
-  </header>
-  <main>
-<section class="page-intro section">
-    <div class="section-kicker reveal">SYSTEM 01 / CANDIDATE WORKSPACE</div>
-    <div class="section-heading reveal">
-        <div><h1>求職者端</h1></div>
-        <p>從選擇正式面試或練習模式，到搜尋職缺、準備履歷與查看過往紀錄。</p>
-    </div>
-</section>
-<section class="section showcase-section">
-    <div class="showcase-browser reveal">
-        <div class="browser-chrome">
-            <div class="browser-dots"><i></i><i></i><i></i></div>
-            <span>SHIKISO / CANDIDATE WORKSPACE</span>
-            <span class="demo-badge">系統介面示意 · 模擬資料</span>
-        </div>
-        <div class="candidate-console">
-            <aside class="console-sidebar">
-                <div class="console-brand"><span class="brand-mark">S</span><span>求職者工作區</span></div>
-                <a class="is-current" href="#candidate-jobs">職缺與面試</a>
-                <a href="#candidate-profile">個人檔案</a>
-                <a href="system03.html#candidate-records">歷史面試紀錄</a>
-                <div class="sidebar-role">CANDIDATE</div>
-            </aside>
-            <div class="console-main">
-                <div class="console-topline">
-                    <div><span class="eyebrow">CANDIDATE PORTAL</span><h2>開始一場面試</h2></div>
-                    <span class="status-pill">示意帳號</span>
-                </div>
-                <div class="mode-switch" aria-label="面試模式示意">
-                    <button type="button" class="is-active" aria-pressed="true">正式面試</button>
-                    <button type="button" aria-pressed="false">練習模式</button>
-                </div>
-                <div class="candidate-layout">
-                    <section class="console-panel" id="candidate-jobs">
-                        <div class="panel-title-row"><div><span class="panel-eyebrow">AVAILABLE JOBS</span><h3>職缺列表</h3></div><span class="status-pill">示意職缺</span></div>
-                        <label class="showcase-search"><span aria-hidden="true">⌕</span><input type="search" data-job-search placeholder="搜尋公司或職稱" aria-label="搜尋示意職缺"></label>
-                        <div class="showcase-job-list">
-                            <article class="showcase-job-card" data-job-card>
-                                <div class="job-card-top"><span class="job-company-mark">N</span><span class="status-pill">正式面試</span></div>
-                                <h4>前端工程師</h4><b>Northstar Digital</b>
-                                <p>參與網站介面開發、元件維護與跨職能協作。</p>
-                                <button type="button" class="text-button" data-select-job="前端工程師｜Northstar Digital">查看職缺並準備應徵 <span>→</span></button>
-                            </article>
-                            <article class="showcase-job-card" data-job-card>
-                                <div class="job-card-top"><span class="job-company-mark">M</span><span class="status-pill">正式面試</span></div>
-                                <h4>產品企劃專員</h4><b>明日設計研究室</b>
-                                <p>整理使用者需求、協助規劃產品流程與專案溝通。</p>
-                                <button type="button" class="text-button" data-select-job="產品企劃專員｜明日設計研究室">查看職缺並準備應徵 <span>→</span></button>
-                            </article>
-                            <article class="showcase-job-card" data-job-card>
-                                <div class="job-card-top"><span class="job-company-mark">L</span><span class="status-pill">正式面試</span></div>
-                                <h4>資料分析師</h4><b>Lightwell Analytics</b>
-                                <p>協助整理資料、分析問題並向團隊說明發現。</p>
-                                <button type="button" class="text-button" data-select-job="資料分析師｜Lightwell Analytics">查看職缺並準備應徵 <span>→</span></button>
-                            </article>
-                        </div>
-                        <p class="showcase-caption">公司、職稱與職務說明皆為展示用示意資料；搜尋僅篩選本頁示意職缺。</p>
-                    </section>
-                    <aside class="console-panel profile-panel" id="candidate-profile">
-                        <div class="panel-title-row"><div><span class="panel-eyebrow">PROFILE & SETUP</span><h3>面試準備</h3></div><span class="icon-outline">♙</span></div>
-                        <form data-candidate-form>
-                            <label class="form-label" for="candidate-name">姓名</label>
-                            <input class="console-input" id="candidate-name" type="text" value="展示候選人" autocomplete="off">
-                            <label class="form-label" for="resume-file">履歷（選填）</label>
-                            <label class="file-drop" for="resume-file"><span class="upload-symbol">↑</span><b>選擇履歷檔案</b><small>PDF / JPG / PNG / WEBP · 8 MB 內</small><input id="resume-file" type="file" accept="application/pdf,image/jpeg,image/png,image/webp" data-resume-file></label>
-                            <div class="file-selected" data-resume-name>尚未選擇履歷</div>
-                            <label class="form-label" for="selected-job">應徵職缺</label>
-                            <input class="console-input" id="selected-job" type="text" value="請從職缺列表選擇" readonly data-selected-job>
-                            <div class="job-config-summary">
-                                <span class="panel-eyebrow">此職缺的面試設定</span>
-                                <div><span>面試官 Persona</span><b>引導式（示意職缺設定）</b></div>
-                                <div><span>面試官聲音</span><b>marin（依職缺設定）</b></div>
-                                <div><span>面試時長</span><b>15 分鐘（面試預設）</b></div>
-                            </div>
-                            <button class="button button-primary setup-submit" type="submit">進入面試前同意流程 <span>↗</span></button>
-                            <p class="showcase-caption" data-setup-status role="status">介面示意，不會啟動面試或傳送履歷。</p>
-                        </form>
-                    </aside>
-                </div>
-                <section class="console-panel history-panel" id="candidate-records">
-                    <div class="panel-title-row"><div><span class="panel-eyebrow">MY INTERVIEWS</span><h3>歷史面試紀錄</h3></div><a class="text-button" href="system03.html#candidate-records">查看報告介面 →</a></div>
-                    <div class="history-row"><span class="history-icon">▤</span><div><b>面試紀錄與練習回饋</b><small>依帳號列出已保存的面試；可開啟報告或刪除紀錄與影片。</small></div><span class="status-pill">個人檢視</span></div>
-                </section>
+<html lang="zh-Hant-TW">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#090909">
+        <meta name="description" content="識相 AI 自動化面試官專題展示｜求職者平台。">
+        <title>求職者平台｜SHIKISO 識相 AI 自動化面試官</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="cursor-glow" aria-hidden="true"></div>
+        <header class="topbar">
+            <div class="wrap bar">
+                <a class="brand" href="index.html" aria-label="SHIKISO 識相專題首頁"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI 面試專題</small></span></a>
+                <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="開啟導覽選單"><span></span><span></span></button>
+                <nav id="navigation" class="nav" aria-label="主要導覽">
+                    <a href="index.html">專題總覽</a>
+                    <a href="team.html">團隊介紹</a>
+                    <a href="system01.html">求職者平台</a>
+                    <a href="system02.html">AI 即時面試</a>
+                    <a href="system03.html">報告與管理</a>
+                </nav>
             </div>
-        </div>
-    </div>
-</section>
-<section class="section candidate-steps-section">
-    <div class="section-kicker reveal">CANDIDATE FLOW</div>
-    <div class="section-heading reveal"><div><h2>由職缺設定帶入<br><em>面試情境與題目。</em></h2></div><p>正式面試會依所選職缺使用企業設定的 Persona、語音及題目；Persona 選項包含引導式、嚴謹及專注專業能力，語音為 marin 或 cedar。選填履歷可供面試提問參考。</p></div>
-    <div class="observation-steps">
-        <article class="observation-step reveal"><span>01 / SELECT</span><h3>搜尋公司或職稱</h3><p>瀏覽職缺內容後選擇應徵；工作區也提供正式面試與練習模式。</p></article>
-        <article class="observation-step reveal delay-1"><span>02 / PREPARE</span><h3>確認姓名與履歷</h3><p>履歷可選填，支援 PDF、JPG、PNG、WEBP，單檔上限 8 MB。畫面上傳互動為本展示示意。</p></article>
-        <article class="observation-step reveal delay-2"><span>03 / CONSENT</span><h3>閱讀同意後進入面試</h3><p>開始正式面試前會先顯示資料處理同意頁；表情觀察若職缺已啟用，仍須另外勾選。</p></article>
-    </div>
-</section>
-  </main>
-  <footer class="footer">
-    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI INTERVIEW</small></span></a>
-    <p>看見能力，不只聽見答案。</p>
-    <nav class="footer-nav" aria-label="頁尾導覽"><a href="index.html">專題簡介</a><a href="team.html">組員介紹</a><a href="system01.html">系統首頁</a><a href="system02.html">面試流程</a><a href="system03.html">結果分析</a></nav>
-    <span>© 2026 SHIKISO PROJECT. ALL RIGHTS RESERVED.</span>
-  </footer>
-  <script src="js/script.js"></script>
-  <script src="js/showcase.js"></script>
-</body>
+        </header>
+        <main>
+            <section class="page-intro reveal">
+                <span class="section-kicker">求職者平台</span>
+                <div class="section-heading">
+                    <h1>面試開始前，<br><em>先做好準備。</em></h1>
+                    <p>從建立帳號到選擇面試模式，逐步確認職缺、履歷與資料使用範圍。</p>
+                </div>
+            </section>
+            <section class="auth">
+                <div class="copy reveal">
+                    <span class="section-kicker"><b>01</b> 求職者平台</span>
+                    <h2>帳號登入與註冊</h2>
+                    <p>已有帳號可直接登入。初次使用時，請在註冊畫面選擇求職者身分。</p>
+                </div>
+                <div class="media reveal">
+                    <div class="grid cols-2">
+                        <figure class="static-figure">
+                            <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_022.png" width="1040" height="1268" alt="帳號及密碼登入欄位" loading="eager" draggable="false">
+                            <figcaption>登入｜使用既有帳號</figcaption>
+                        </figure>
+                        <figure class="static-figure">
+                            <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_021.png" width="1080" height="1498" alt="註冊時展開的角色選單" loading="eager" draggable="false">
+                            <figcaption>註冊｜選擇帳號角色</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+            <section class="split">
+                <div class="copy reveal">
+                    <span class="section-kicker"><b>02</b> 求職者平台</span>
+                    <h2>職缺搜尋與選擇</h2>
+                    <p>依公司或職稱搜尋，瀏覽工作內容與條件。確認想應徵的職缺後，選擇正式面試或先練習。</p>
+                </div>
+                <div class="media reveal">
+                    <figure class="static-figure">
+                        <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_008.png" width="1994" height="1504" alt="面試模式與職缺搜尋結果" loading="eager" draggable="false">
+                        <figcaption>職缺列表｜比較工作內容與面試選項</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section class="portrait split reverse">
+                <div class="copy reveal">
+                    <span class="section-kicker"><b>03</b> 求職者平台</span>
+                    <h2>個人資料與履歷管理</h2>
+                    <p>確認姓名並上傳履歷。儲存後，可在個人檔案下方依日期和職缺回顧歷史面試紀錄。</p>
+                </div>
+                <div class="media reveal">
+                    <figure class="static-figure">
+                        <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_007.png" width="974" height="1276" alt="個人檔案中的姓名、履歷上傳及歷史面試紀錄" loading="lazy" draggable="false">
+                        <figcaption>個人檔案｜管理履歷與面試紀錄</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section class="modes">
+                <div class="copy reveal">
+                    <span class="section-kicker"><b>04</b> 求職者平台</span>
+                    <h2>正式面試與練習面試</h2>
+                </div>
+                <div class="media reveal">
+                    <div class="grid cols-2">
+                        <article class="card reveal">
+                            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v16H4ZM8 12l3 3 5-6"/></svg>
+                            <h3>正式面試</h3>
+                            <p>針對應徵職缺建立面試紀錄。企業可在授權範圍內查看正式報告與影音。</p>
+                        </article>
+                        <article class="card reveal">
+                            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 8a9 9 0 1 0 0 8M20 3v6h-6M12 7v5l3 2"/></svg>
+                            <h3>練習面試</h3>
+                            <p>僅提供本人改善建議及錄影，企業無法查看，也不呈現四大能力評級。</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section id="consent" class="portrait split">
+                <div class="copy reveal">
+                    <span class="section-kicker"><b>05</b> 求職者平台</span>
+                    <h2>面試資料授權同意</h2>
+                    <p>必要同意涵蓋面試資料的蒐集與處理。閱讀用途及保存說明後，確認同意才能開始。</p>
+                    <p>表情觀察另行徵詢。即使不同意，也能進行面試，且不影響能力評估。</p>
+                </div>
+                <div class="media reveal">
+                    <figure class="static-figure">
+                        <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_010.png" width="1282" height="1398" alt="必要同意與選填表情觀察的獨立勾選欄位" loading="lazy" draggable="false">
+                        <figcaption>同意確認｜分別決定必要授權與選填項目</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section class="split reverse flow">
+                <div class="copy reveal">
+                    <span class="section-kicker"><b>06</b> 求職者平台</span>
+                    <h2>求職者操作流程</h2>
+                    <p>登入後選擇職缺、確認履歷及面試模式，完成授權後開始對話。結束後，回到個人檔案查看該次面試的結果。</p>
+                </div>
+                <div class="media reveal">
+                    <figure class="static-figure">
+                        <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_020.png" width="1046" height="1804" alt="求職者從選擇職缺到完成面試及查看報告的流程圖" loading="lazy" draggable="false">
+                        <figcaption>求職者流程｜面試準備、進行與回顧</figcaption>
+                    </figure>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="wrap">
+                <a class="brand" href="index.html" aria-label="SHIKISO 識相專題首頁"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI 面試專題</small></span></a>
+                <p>看見能力，不只聽見答案。</p>
+                <nav class="footer-nav" aria-label="頁尾導覽">
+                    <a href="index.html">專題總覽</a>
+                    <a href="team.html">團隊介紹</a>
+                    <a href="system01.html">求職者平台</a>
+                    <a href="system02.html">AI 即時面試</a>
+                    <a href="system03.html">報告與管理</a>
+                </nav>
+                <small>© 2026 SHIKISO 專題。版權所有。</small>
+            </div>
+        </footer>
+        <script src="js/script.js"></script>
+    </body>
 </html>

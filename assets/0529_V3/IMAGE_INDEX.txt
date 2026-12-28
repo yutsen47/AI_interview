@@ -1,0 +1,53 @@
+ALL WORD DOCUMENT IMAGES
+
+Total images extracted: 47
+All files are original embedded images extracted from DOCX files.
+Files are stored together in this single folder.
+
+DOC04_PROJECT_OVERVIEW_IMAGE_001.png | 1800x1000 | PNG | A01-識相 Shikiso AI Interview 自動化面試官_簡介.docx
+DOC01_0529_V3_IMAGE_001.png | 1702x1470 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_002.png | 2404x1178 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_003.png | 1288x1158 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_004.png | 1046x1804 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_005.png | 1299x770 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_006.png | 1298x697 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_007.png | 1299x772 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_008.png | 1299x772 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_009.png | 1299x696 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC01_0529_V3_IMAGE_010.png | 1299x771 | PNG | 識相 AI自動化面試官 0529 v3.docx
+DOC02_ANNOTATED_V2_IMAGE_001.png | 1024x576 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_002.png | 842x186 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_003.png | 996x1596 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_004.png | 694x1010 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_005.png | 1992x1366 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_006.png | 1966x1476 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_007.png | 974x1276 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_008.png | 1994x1504 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_009.png | 1298x1458 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_010.png | 1282x1398 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_011.png | 3002x1634 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_012.png | 1702x1470 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_013.png | 822x1130 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_014.png | 530x262 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_015.png | 450x228 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_016.png | 476x278 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_017.png | 2130x1592 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_018.png | 2040x1456 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_019.png | 1288x1158 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_020.png | 1046x1804 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_021.png | 1080x1498 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_022.png | 1040x1268 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_023.png | 1894x1520 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_024.png | 1792x1546 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC02_ANNOTATED_V2_IMAGE_025.png | 840x118 | PNG | 識相 AI自動化面試官_標註版 v2.docx
+DOC03_ANNOTATED_IMAGE_001.png | 1024x576 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_002.png | 2982x1596 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_003.png | 2404x1178 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_004.png | 1702x1470 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_005.png | 1288x1158 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_006.png | 1046x1804 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_007.png | 1299x770 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_008.png | 1994x1504 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_009.png | 3024x1606 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_010.png | 1218x934 | PNG | 識相 AI自動化面試官_標註版.docx
+DOC03_ANNOTATED_IMAGE_011.png | 3002x1634 | PNG | 識相 AI自動化面試官_標註版.docx

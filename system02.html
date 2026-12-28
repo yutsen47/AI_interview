@@ -1,418 +1,178 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="SHIKISO AI 面試四階段流程與專題功能介紹。">
-  <title>AI 面試流程與互動功能｜SHIKISO 識相 AI Interview</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="index.html" aria-label="SHIKISO 專題首頁"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI INTERVIEW</small></span></a>
-    <button class="menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="主要導覽">
-      <a href="index.html">專題簡介</a>
-      <a href="team.html">組員介紹</a>
-      <a href="system01.html">系統首頁</a>
-      <a href="system02.html">面試流程</a>
-      <a href="system03.html">結果分析</a>
-    </nav>
-  </header>
-  <main>
-<section class="page-intro section"><div class="section-kicker reveal">SYSTEM 02 / INTERVIEW</div><div class="section-heading reveal"><div><h1>AI 面試流程與互動功能</h1></div><p>從設定面試情境、進行語音面試，到整理回答證據與查看分析報告。</p></div></section>
-<section class="section showcase-section" id="live-demo">
-    <div class="showcase-browser reveal">
-        <div class="browser-chrome">
-            <div class="browser-dots"><i></i><i></i><i></i></div>
-            <span>SHIKISO / LIVE INTERVIEW</span>
-            <span class="demo-badge">系統介面示意 · 無攝影機或 AI 連線</span>
-        </div>
-        <div class="interview-console">
-            <aside class="console-sidebar interview-sidebar">
-                <div class="console-brand"><span class="brand-mark">S</span><span>面試進行中</span></div>
-                <a class="is-current" href="#live-demo">面試室</a>
-                <a href="#interview-recording">錄影與回放</a>
-                <a href="system03.html#report-preview">面試報告</a>
-                <div class="sidebar-role">SESSION / DEMO</div>
-            </aside>
-            <div class="interview-main">
-                <div class="console-topline">
-                    <div><span class="eyebrow">FORMAL INTERVIEW / DEMO</span><h2>前端工程師 <span class="heading-company">Northstar Digital · 示意職缺</span></h2></div>
-                    <span class="status-pill status-live">● 示意面試中</span>
-                </div>
-                <div class="session-controls" aria-label="面試控制項示意">
-                    <span class="session-progress">面試狀態 <b>進行中（示意）</b></span>
-                    <span class="session-language">面試語言
-                        <button type="button" class="language-button is-active" data-language="zh-TW" aria-pressed="true">繁體中文</button>
-                        <button type="button" class="language-button" data-language="en-US" aria-pressed="false">English</button>
-                    </span>
-                </div>
-                <div class="interview-grid">
-                    <section class="interview-stage" aria-label="面試官與候選人畫面示意">
-                        <div class="interview-stage-head"><span>INTERVIEW ROOM</span><span>示意畫面</span></div>
-                        <div class="video-placeholder candidate-video">
-                            <div class="avatar-placeholder" aria-hidden="true">候</div>
-                            <span class="video-placeholder-label">候選人攝影機畫面位置</span>
-                            <small>此處不存取裝置攝影機</small>
-                        </div>
-                        <div class="ai-interviewer-card">
-                            <div class="ai-avatar"><span></span><span></span><span></span></div>
-                            <div><b>SHIKISO AI 面試官</b><small>Persona 與語音由職缺設定帶入</small></div>
-                            <span class="sound-status">VOICE</span>
-                        </div>
-                        <div class="mock-control-row">
-                            <button type="button" class="media-toggle is-on" data-toggle-state="mic" aria-pressed="true"><span>◉</span><b data-toggle-label="mic">麥克風示意：開啟</b></button>
-                            <button type="button" class="media-toggle is-on" data-toggle-state="camera" aria-pressed="true"><span>▣</span><b data-toggle-label="camera">攝影機示意：開啟</b></button>
-                            <button type="button" class="end-session-button" data-end-session>結束面試（示意）</button>
-                        </div>
-                    </section>
-                    <section class="transcript-console" aria-label="雙方即時逐字稿示意">
-                        <div class="transcript-head"><div><span class="panel-eyebrow">LIVE TRANSCRIPT</span><h3>即時逐字稿</h3></div><span class="status-pill">示意字幕</span></div>
-                        <article class="transcript-turn ai-turn"><div><b>AI 面試官</b><time>00:18</time></div><p data-transcript-ai>可以分享一次你如何和團隊合作，並解決遇到的問題嗎？</p></article>
-                        <article class="transcript-turn candidate-turn"><div><b>候選人</b><time>00:31</time></div><p data-transcript-candidate>我曾在專案中和設計、工程夥伴一起整理需求，再拆分工作項目。</p></article>
-                        <article class="transcript-turn ai-turn"><div><b>AI 面試官</b><time>00:44</time></div><p>當時你負責哪一部分？最後如何確認成果？</p></article>
-                        <div class="transcript-foot">逐字稿依面試語言記錄；英文專有名詞可保留原文。點擊編輯與即時轉寫未連接。</div>
-                    </section>
-                </div>
-                <section class="facial-consent-panel" aria-labelledby="facial-consent-title">
-                    <div class="facial-consent-heading">
-                        <div><span class="panel-eyebrow">CONSENT / OPTIONAL FEATURE</span><h3 id="facial-consent-title">面試前同意與表情觀察選擇</h3></div>
-                        <span class="status-pill">必要同意已完成（流程示意）</span>
-                    </div>
-                    <p>正式面試開始前，候選人需先閱讀並同意面試資料處理；表情觀察是獨立選項，不勾選仍可面試。企業職缺預設關閉，僅在職缺啟用時提供此選項。</p>
-                    <label class="facial-consent-option"><input type="checkbox" data-facial-consent><span><b>我另行同意表情觀察輔助（選填）</b><small>此為啟用職缺下的同意操作示意；目前未勾選，因此不觀察、不取樣。</small></span></label>
-                </section>
-                <section class="facial-demo-panel" aria-labelledby="facial-demo-title">
-                    <div class="facial-demo-top">
-                        <div><span class="panel-eyebrow">OPTIONAL · CANDIDATE ONLY</span><h3 id="facial-demo-title">狀態參考｜表情觀察輔助</h3></div>
-                        <button type="button" class="observation-stop" data-stop-observation aria-pressed="false" disabled>停止觀察（示意）</button>
-                    </div>
-                    <div class="facial-demo-content">
-                        <div class="observation-state is-paused" data-observation-state><span class="live-dot"></span><b data-observation-label>未另行同意，未啟動觀察（示意）</b><small>若職缺啟用且候選人另行同意，面試中鏡頭開啟時約每 5 秒擷取一張縮圖</small></div>
-                        <div class="observation-signals"><span class="panel-eyebrow">可觀察動作類別</span><div class="signal-tags"><span>微笑</span><span>眉頭收緊</span><span>嘴唇抿合</span><span>眼睛閉合</span><span>未見明顯動作</span></div><small>以上為功能可回傳的標籤種類，非本次實際分析結果。</small></div>
-                        <div class="observation-unavailable"><span class="status-pill">暫無法判定</span><small>例如未偵測到臉部、多張臉、畫面品質不足或資料不確定。</small></div>
-                    </div>
-                    <p class="showcase-caption">此面板只呈現候選人端參考狀態。實際功能需職缺啟用、候選人另行同意、面試開始、鏡頭開啟且連線正常；停止、關鏡頭、頁面隱藏或離開會停止取樣。結果不進逐字稿、B+ 報告或企業端，也不保存截圖及結果。此展示不會取樣或連接 GPT Realtime。</p>
-                </section>
-                <div class="session-end-states" aria-label="面試結束流程示意">
-                    <span class="panel-eyebrow">面試結束流程（示意）</span>
-                    <div><span class="end-state" data-end-state="ended">01 結束面試</span><b>→</b><span class="end-state" data-end-state="processing">02 報告處理中</span><b>→</b><span class="end-state" data-end-state="complete">03 面試完成提示</span></div>
-                    <p data-end-message role="status">示意中：面試仍在進行；結束後會依序呈現錄影保存、報告分析與完成提示。</p>
-                </div>
+<html lang="zh-Hant-TW">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#090909">
+        <meta name="description" content="識相 AI 自動化面試官專題展示｜AI 即時面試。">
+        <title>AI 即時面試｜SHIKISO 識相 AI 自動化面試官</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="cursor-glow" aria-hidden="true"></div>
+        <header class="topbar">
+            <div class="wrap bar">
+                <a class="brand" href="index.html" aria-label="SHIKISO 識相專題首頁"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI 面試專題</small></span></a>
+                <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="開啟導覽選單"><span></span><span></span></button>
+                <nav id="navigation" class="nav" aria-label="主要導覽">
+                    <a href="index.html">專題總覽</a>
+                    <a href="team.html">團隊介紹</a>
+                    <a href="system01.html">求職者平台</a>
+                    <a href="system02.html">AI 即時面試</a>
+                    <a href="system03.html">報告與管理</a>
+                </nav>
             </div>
-        </div>
-    </div>
-</section>
-<section class="section recording-showcase" id="interview-recording">
-    <div class="section-heading reveal"><div><span class="section-kicker">RECORDING / PLAYBACK</span><h2>錄影回放與字幕<br><em>依時間同步。</em></h2></div><p>面試期間會錄下雙方語音及候選人鏡頭（若授權）；逐字稿保留相對時間，回放時可同步定位字幕與引用證據。</p></div>
-    <div class="playback-console reveal">
-        <div class="playback-screen"><div class="playback-placeholder"><span>▶</span><b>面試錄影回放示意</b><small>非實際影片 · 未載入錄影檔</small></div><div class="playback-caption">字幕示意：選取逐字稿項目後可定位到對應時間。</div></div>
-        <div class="playback-side"><div class="panel-title-row"><div><span class="panel-eyebrow">SYNCED TRANSCRIPT</span><h3>同步字幕示意</h3></div><span class="status-pill">示意資料</span></div><div class="playback-turn"><time>00:18</time><b>AI 面試官</b><span>可以分享一次你如何和團隊合作嗎？</span></div><div class="playback-turn"><time>00:31</time><b>候選人</b><span>我曾和設計、工程夥伴一起整理需求。</span></div><div class="playback-turn"><time>00:44</time><b>AI 面試官</b><span>最後如何確認成果？</span></div></div>
-    </div>
-</section>
-<section class="workflow section" id="workflow">
-  <div class="section-kicker reveal">03 / HOW IT WORKS</div>
-  <div class="section-heading reveal"><div><h2>一場面試，<br><em>四個清楚步驟。</em></h2></div><p>從職缺與履歷背景，到面試後的逐題分析，讓過程與結果都能被回顧。</p></div>
-  <div class="flow-line">
-    <article class="flow-step reveal"><div class="flow-index">01</div><div class="flow-symbol">▤</div><h3>設定面試情境</h3><p>選擇職缺、面試風格與題目，可選填履歷作為提問背景。</p><small>SETUP</small></article>
-    <article class="flow-step reveal delay-1"><div class="flow-index">02</div><div class="flow-symbol">◉</div><h3>進行語音面試</h3><p>透過即時語音與 AI 對話，系統依回答內容延伸追問。</p><small>INTERVIEW</small></article>
-    <article class="flow-step reveal delay-2"><div class="flow-index">03</div><div class="flow-symbol">⌁</div><h3>整理回答證據</h3><p>彙整逐字稿與面試紀錄，分析回答中的具體資訊。</p><small>ANALYSIS</small></article>
-    <article class="flow-step reveal delay-3"><div class="flow-index">04</div><div class="flow-symbol">▥</div><h3>查看分析報告</h3><p>對照能力面向、逐題證據與改善行動，安排後續練習。</p><small>REPORT</small></article>
-  </div>
-</section>
-<section class="features section" id="features">
-
-                <div class="section-kicker reveal">
-                    02 / CORE FEATURES
+        </header>
+        <main>
+            <section class="page-intro reveal">
+                <span class="section-kicker">AI 即時面試</span>
+                <div class="section-heading">
+                    <h1>一次對話，<br><em>完整保留脈絡。</em></h1>
+                    <p>從準備畫面到對話回顧，了解即時追問、錄影與選填觀察的運作方式。</p>
                 </div>
-
-                <div class="section-heading reveal">
-                    <div>
-                        <h2>
-                            從面試互動到<br>
-                            <em>具體改善行動。</em>
-                        </h2>
-                    </div>
-
-                    <p>
-                        不只完成一場面試，更把過程中的回答
-                        轉化為下一次練習的方向。
-                    </p>
-                </div>
-
-                <div class="feature-grid">
-
-                    <article class="feature-card feature-large reveal">
-
-                        <div class="feature-top">
-                            <span class="feature-number">01</span>
-                            <span class="feature-icon">◉</span>
-                        </div>
-
-                        <div class="mini-wave"></div>
-
-                        <h3>即時語音面試</h3>
-
-                        <p>
-                            透過麥克風與 AI 面試官即時對話，
-                            顯示雙方逐字稿，並可在繁體中文與英文情境間切換。
-                        </p>
-
-                        <span class="feature-tag">
-                            REAL-TIME VOICE · LIVE CAPTIONS
-                        </span>
-
-                    </article>
-
-                    <article class="feature-card reveal delay-1">
-
-                        <div class="feature-top">
-                            <span class="feature-number">02</span>
-                            <span class="feature-icon">⌘</span>
-                        </div>
-
-                        <div class="mini-profile">
-                            <i></i>
-                            <i></i>
-                            <i></i>
-                            <b>CV</b>
-                        </div>
-
-                        <h3>履歷輔助與延伸提問</h3>
-
-                        <p>
-                            可選擇上傳履歷，AI 依職務需求與回答內容追問，
-                            協助補充做法及成果。
-                        </p>
-
-                        <span class="feature-tag">
-                            CONTEXT-AWARE QUESTIONS
-                        </span>
-
-                    </article>
-
-                    <article class="feature-card reveal">
-
-                        <div class="feature-top">
-                            <span class="feature-number">03</span>
-                            <span class="feature-icon">◈</span>
-                        </div>
-
-                        <div class="style-pills">
-                            <i>引導式</i>
-                            <i>嚴謹</i>
-                            <i>專注專業</i>
-                        </div>
-
-                        <h3>面試官風格設定</h3>
-
-                        <p>
-                            企業可依職缺選擇面試官風格與聲音，
-                            建立不同的面試情境。
-                        </p>
-
-                        <span class="feature-tag">
-                            CUSTOM INTERVIEW STYLE
-                        </span>
-
-                    </article>
-
-                    <article class="feature-card feature-large reveal delay-1">
-
-                        <div class="feature-top">
-                            <span class="feature-number">04</span>
-                            <span class="feature-icon">▤</span>
-                        </div>
-
-                        <div class="report-preview">
-
-                            <div class="report-ring">
-                                <b>4</b>
-                                <small>面向</small>
-                            </div>
-
-                            <div class="report-lines">
-                                <i></i>
-                                <i></i>
-                                <i></i>
-                                <i></i>
-                            </div>
-
-                            <div class="report-levels">
-                                <span>發展中</span>
-                                <span>基本達標</span>
-                                <span>穩定展現</span>
-                                <span>明確優勢</span>
-                            </div>
-
-                        </div>
-
-                        <h3>四面向四級能力報告</h3>
-
-                        <p>
-                            從回答具體度、內容組織、職務匹配及專業深度
-                            四個面向整理能力表現；證據不足時標示「無法判定」。
-                        </p>
-
-                        <span class="feature-tag">
-                            FOUR-DIMENSION ANALYSIS
-                        </span>
-
-                    </article>
-
-                    <article class="feature-card reveal">
-
-                        <div class="feature-top">
-                            <span class="feature-number">05</span>
-                            <span class="feature-icon">◎</span>
-                        </div>
-
-                        <div class="timeline-preview">
-                            <i></i>
-                            <i></i>
-                            <i></i>
-                            <i></i>
-                        </div>
-
-                        <h3>逐題分析與證據對照</h3>
-
-                        <p>
-                            提供回答摘要、逐字稿證據、待補充內容與下一步行動，
-                            方便回顧判定依據。
-                        </p>
-
-                        <span class="feature-tag">
-                            TRACEABLE FEEDBACK
-                        </span>
-
-                    </article>
-
-                    <article class="feature-card reveal delay-1">
-
-                        <div class="feature-top">
-                            <span class="feature-number">06</span>
-                            <span class="feature-icon">▷</span>
-                        </div>
-
-                        <div class="video-preview">
-                            <span>▶</span>
-                            <i>00:42</i>
-                            <b>CAPTION SYNC</b>
-                        </div>
-
-                        <h3>面試錄影與回放</h3>
-
-                        <p>
-                            取得裝置授權後，可錄製面試過程並依時間標記對照字幕，
-                            協助使用者回顧。
-                        </p>
-
-                        <span class="feature-tag">
-                            VIDEO REPLAY
-                        </span>
-
-                    </article>
-
-                    <article class="feature-card reveal">
-
-                        <div class="feature-top">
-                            <span class="feature-number">07</span>
-                            <span class="feature-icon">▦</span>
-                        </div>
-
-                        <div class="job-preview">
-                            <span>JOB MANAGEMENT</span>
-                            <i></i>
-                            <i></i>
-                            <i></i>
-                        </div>
-
-                        <h3>企業職缺與報告管理</h3>
-
-                        <p>
-                            企業可管理自己的職缺、需求與題目，
-                            並查閱面試報告及紀錄，供招募人員人工評估。
-                        </p>
-
-                        <span class="feature-tag">
-                            EMPLOYER DASHBOARD
-                        </span>
-
-                    </article>
-
-                    <article class="feature-card reveal delay-1">
-
-                        <div class="feature-top">
-                            <span class="feature-number">08</span>
-                            <span class="feature-icon">⌁</span>
-                        </div>
-
-                        <div class="face-preview">
-                            <span>◌</span>
-                            <i>OPTIONAL EXPERIMENT</i>
-                        </div>
-
-                        <h3>AI 表情觀察輔助</h3>
-
-                        <p>
-                            職缺端預設關閉；企業啟用後仍須求職者另行同意。AI 描述單張畫面中可見的動作，結果僅本人可見。
-                        </p>
-
-                        <span class="feature-tag">
-                            OPTIONAL · CONSENT · CANDIDATE ONLY
-                        </span>
-
-                    </article>
-
-                </div>
-
-                <p class="section-note">
-                    ※ 表情觀察為選用實驗功能；
-                    不判定自信、緊張或人格，也不作為正式能力評估依據。
-                </p>
-
             </section>
-<section class="facial-observation section" id="facial-observation">
-    <div class="section-kicker reveal">OPTIONAL / FACIAL OBSERVATION</div>
-    <div class="section-heading reveal">
-        <div>
-            <h2>只描述畫面中<br><em>可觀察到的動作。</em></h2>
-        </div>
-        <p>這項選填實驗功能與正式面試能力評估分開。AI 不從表情推論情緒、自信、緊張、人格或職務能力。</p>
-    </div>
-    <div class="observation-steps">
-        <article class="observation-step reveal">
-            <span>01 / CONSENT</span>
-            <h3>分別取得同意</h3>
-            <p>企業須先在職缺設定啟用，預設為關閉；候選人於面試前另行勾選同意。未勾選仍可正常面試。</p>
-        </article>
-        <article class="observation-step reveal delay-1">
-            <span>02 / CAMERA</span>
-            <h3>鏡頭開啟時取樣</h3>
-            <p>面試開始、攝影機已授權且畫面可用時，約每 5 秒擷取一張縮小的 JPEG 畫面並傳送至 OpenAI GPT Realtime。關閉鏡頭、停止觀察、頁面隱藏或離開時停止取樣。</p>
-        </article>
-        <article class="observation-step reveal delay-2">
-            <span>03 / REFERENCE</span>
-            <h3>顯示輔助描述</h3>
-            <p>獨立文字回覆可描述微笑、眉頭收緊、嘴唇抿合、眼睛閉合等單張畫面可見動作；無法可靠觀察時會顯示暫無法判定。</p>
-        </article>
-    </div>
-    <p class="section-note">實作說明：系統不另存這些截圖或觀察結果；已傳送的影像仍依 OpenAI 適用服務條款與資料政策處理。停止觀察可停止後續取樣，無法撤回已傳送的影像。結果不寫入逐字稿、B+ 報告或企業端。</p>
-</section>
-  </main>
-  <footer class="footer">
-    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI INTERVIEW</small></span></a>
-    <p>看見能力，不只聽見答案。</p>
-    <nav class="footer-nav" aria-label="頁尾導覽"><a href="index.html">專題簡介</a><a href="team.html">組員介紹</a><a href="system01.html">系統首頁</a><a href="system02.html">面試流程</a><a href="system03.html">結果分析</a></nav>
-    <span>© 2026 SHIKISO PROJECT. ALL RIGHTS RESERVED.</span>
-  </footer>
-  <script src="js/script.js"></script>
-  <script src="js/showcase.js"></script>
-</body>
+            <section class="showroom">
+                <div class="copy reveal">
+                    <span class="section-kicker">01 / AI 即時面試</span>
+                    <h2>即時面試室</h2>
+                    <p>進入面試室後，先確認麥克風與鏡頭狀態。開始面試後，右側逐字稿會依序呈現雙方發言。</p>
+                </div>
+                <div class="media reveal">
+                    <figure class="static-figure">
+                        <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_011.png" width="3002" height="1634" alt="即時面試室尚未開始對話的待機介面" loading="eager" draggable="false">
+                        <figcaption>面試室準備畫面｜開始前確認影音設備</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section class="settings">
+                <div class="copy reveal">
+                    <span class="section-kicker">02 / AI 即時面試</span>
+                    <h2>面試官風格與語音</h2>
+                    <p>面試官風格包含引導式、嚴謹及專注專業能力。聲音可另行設定，讓提問方式與語音分別符合職缺需求。</p>
+                </div>
+                <div class="media reveal">
+                    <div class="grid cols-2">
+                        <figure class="static-figure">
+                            <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_002.png" width="842" height="186" alt="引導式、嚴謹及專注專業能力選項" loading="lazy" draggable="false">
+                            <figcaption>風格設定｜選擇提問方式</figcaption>
+                        </figure>
+                        <figure class="static-figure">
+                            <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_025.png" width="840" height="118" alt="面試官聲音選單" loading="lazy" draggable="false">
+                            <figcaption>語音設定｜選擇面試官聲音</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+            <section class="portrait split">
+                <div class="copy reveal">
+                    <span class="section-kicker">03 / AI 即時面試</span>
+                    <h2>即時語音與逐字稿</h2>
+                    <p>面試支援中文及英文。逐字稿標示發言者與時間，方便找回每一輪問答。</p>
+                    <p>例如，求職者提到負責產品體驗後，AI 面試官可立即追問如何運用使用者研究改善產品流程。</p>
+                </div>
+                <div class="media reveal">
+                    <figure class="static-figure">
+                        <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_013.png" width="822" height="1130" alt="逐字稿依時間列出面試官、候選人與延伸追問" loading="lazy" draggable="false">
+                        <figcaption>逐字稿｜從工作經驗追問具體做法</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section class="split">
+                <div class="copy reveal">
+                    <span class="section-kicker">04 / AI 即時面試</span>
+                    <h2>錄影與回放</h2>
+                    <p>面試結束後，依授權從報告回看錄影。對照逐字稿時間點，可重新聽取問題與完整回答。</p>
+                </div>
+                <div class="media reveal">
+                    <a class="button button-primary" href="system03.html#replay">查看報告與回放 ↗</a>
+                </div>
+            </section>
+            <section class="portrait split reverse">
+                <div class="copy reveal">
+                    <span class="section-kicker">05 / AI 即時面試</span>
+                    <h2>面試前資料同意</h2>
+                    <p>開始前先閱讀蒐集項目、處理目的及保存方式，再確認必要授權。表情觀察有獨立的選填同意欄位，拒絕不影響面試。</p>
+                </div>
+                <div class="media reveal">
+                    <figure class="static-figure">
+                        <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_009.png" width="1298" height="1458" alt="資料蒐集與處理授權同意書內容" loading="lazy" draggable="false">
+                        <figcaption>資料授權｜確認面試資料的使用範圍</figcaption>
+                    </figure>
+                    <a href="system01.html#consent">查看兩項同意欄位 →</a>
+                </div>
+            </section>
+            <section id="facial-observation">
+                <div class="copy reveal">
+                    <span class="section-kicker">06 / AI 即時面試</span>
+                    <h2>選填式表情觀察</h2>
+                    <p>僅限正式面試，預設關閉。企業須先在職缺設定啟用，求職者也須另外同意。面試進行且鏡頭開啟時，約每 5 秒取樣一次。</p>
+                    <p>僅描述可觀察的臉部動作，不推論情緒、人格、自信或工作能力。結果僅供本人參考，不納入能力評估或企業報告，也不另存觀察縮圖及觀察結果。</p>
+                </div>
+                <div class="media reveal">
+                    <div class="grid cols-3">
+                        <figure class="static-figure">
+                            <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_014.png" width="530" height="262" alt="狀態參考顯示觀察中" loading="lazy" draggable="false">
+                            <figcaption><strong>觀察中</strong>正在觀察可見動作</figcaption>
+                        </figure>
+                        <figure class="static-figure">
+                            <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_015.png" width="450" height="228" alt="狀態更新為微笑動作" loading="lazy" draggable="false">
+                            <figcaption><strong>已更新</strong>顯示本次觀察到的動作</figcaption>
+                        </figure>
+                        <figure class="static-figure">
+                            <img src="assets/0529_V3/DOC02_ANNOTATED_V2_IMAGE_016.png" width="476" height="278" alt="資料不足，無法判定" loading="lazy" draggable="false">
+                            <figcaption><strong>暫無法判定</strong>目前資料不足</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <div class="copy reveal">
+                    <span class="section-kicker">07 / AI 即時面試</span>
+                    <h2>面試流程</h2>
+                </div>
+                <div class="media reveal">
+                    <div class="flow-line">
+                        <article class="flow-step reveal">
+                            <span class="flow-index">01</span>
+                            <h3>確認授權</h3>
+                            <p>確認資料同意、語言與面試設定。</p>
+                        </article>
+                        <article class="flow-step reveal">
+                            <span class="flow-index">02</span>
+                            <h3>準備設備</h3>
+                            <p>確認鏡頭和麥克風可用，再開始面試。</p>
+                        </article>
+                        <article class="flow-step reveal">
+                            <span class="flow-index">03</span>
+                            <h3>即時對話</h3>
+                            <p>回答問題與追問。離開全螢幕時會暫停互動。</p>
+                        </article>
+                        <article class="flow-step reveal">
+                            <span class="flow-index">04</span>
+                            <h3>結束面試</h3>
+                            <p>結束對話，等待紀錄整理後回顧結果。</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="wrap">
+                <a class="brand" href="index.html" aria-label="SHIKISO 識相專題首頁"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI 面試專題</small></span></a>
+                <p>看見能力，不只聽見答案。</p>
+                <nav class="footer-nav" aria-label="頁尾導覽">
+                    <a href="index.html">專題總覽</a>
+                    <a href="team.html">團隊介紹</a>
+                    <a href="system01.html">求職者平台</a>
+                    <a href="system02.html">AI 即時面試</a>
+                    <a href="system03.html">報告與管理</a>
+                </nav>
+                <small>© 2026 SHIKISO 專題。版權所有。</small>
+            </div>
+        </footer>
+        <script src="js/script.js"></script>
+    </body>
 </html>
