@@ -1,31 +1,59 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-Hant">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="SHIKISO 識相 AI Interview 專題緣起、特色與貢獻。">
-  <title>專題簡介｜SHIKISO 識相 AI Interview</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <div class="cursor-glow" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="index.html" aria-label="SHIKISO 專題首頁"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI INTERVIEW</small></span></a>
-    <button class="menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="主要導覽">
-      <a href="index.html">專題簡介</a>
-      <a href="team.html">組員介紹</a>
-      <a href="system01.html">系統首頁</a>
-      <a href="system02.html">面試流程</a>
-      <a href="system03.html">結果分析</a>
-    </nav>
-  </header>
-  <main>
-<section class="hero section" id="home">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#080914">
+        <meta name="description" content="識相 Shikiso — AI Interview 自動化面試官。讓每一次面試，都成為更了解自己的機會。">
+
+        <title>SHIKISO 識相｜AI Interview</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap"
+            rel="stylesheet"
+        >
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+
+        <!-- 滑鼠光暈 -->
+        <div class="cursor-glow" aria-hidden="true"></div>
+
+        <!-- 導覽列 -->
+        <header class="topbar">
+
+                <a class="brand" href="index.html" aria-label="Shikiso 首頁">
+                <span class="brand-mark">S</span>
+                <span>
+                    SHIKISO<span class="brand-dot">.</span>
+                    <small>識相 · AI INTERVIEW</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" aria-label="開啟選單" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" aria-label="主要導覽">
+                <a href="index.html">專題簡介</a>
+                <a href="team.html">組員介紹</a>
+                <a href="system01.html">系統首頁</a>
+                <a href="system02.html">面試流程</a>
+                <a href="system03.html">結果分析</a>
+            </nav>
+
+        </header>
+
+        <main>
+
+            <!-- 首頁主視覺 -->
+            <section class="hero section" id="home">
 
                 <div class="hero-grid"></div>
                 <div class="orb orb-one"></div>
@@ -54,7 +82,7 @@
                     </p>
 
                     <div class="hero-actions">
-                        <a class="button button-primary" href="system02.html#features">
+                        <a class="button button-primary" href="#features">
                             探索系統 <span>↘</span>
                         </a>
 
@@ -91,17 +119,17 @@
 
                             <div>
                                 <strong>Shikiso AI</strong>
-                                <small>正在聆聽你的回答</small>
+                                <small>面試介面示意 · 未連接 AI</small>
                             </div>
 
-                            <span class="sound-status">LIVE</span>
+                            <span class="sound-status">DEMO</span>
 
                         </div>
 
                         <div class="waveform" aria-label="語音波形示意"></div>
 
                         <div class="voice-caption">
-                            <small>AI INTERVIEWER</small>
+                            <small>示意提問 · DEMO TRANSCRIPT</small>
                             <p>
                                 「可以分享一次你如何解決問題，
                                 並且達成目標的經驗嗎？」
@@ -146,7 +174,8 @@
                 </a>
 
             </section>
-<section class="intro section" id="about">
+            <!-- 專題介紹 -->
+            <section class="intro section" id="about">
 
                 <div class="section-kicker reveal">
                     01 / ABOUT SHIKISO
@@ -208,22 +237,477 @@
                 </div>
 
             </section>
-<section class="contributions section" id="contributions">
-    <div class="section-kicker reveal">PROJECT CONTRIBUTIONS</div>
-    <div class="contribution-grid">
-        <article class="contribution-card reveal">
-            <span>01 / ACADEMIC</span>
-            <h2>AI 面試分析應用</h2>
-            <p class="contribution-copy">整合 AI 語音互動與回答內容分析，探索多面向面試評估方式，提供 AI 輔助面試的實作參考。</p>
-        </article>
-        <article class="contribution-card reveal delay-1">
-            <span>02 / PRACTICAL</span>
-            <h2>面試練習與評估輔助</h2>
-            <p class="contribution-copy">提供求職者反覆練習的機會，並協助企業整理面試資訊，作為人才評估與人資決策的參考。</p>
-        </article>
-    </div>
-</section>
-<section class="experience section" id="experience">
+
+            <!-- 核心功能 -->
+            <section class="features section" id="features">
+
+                <div class="section-kicker reveal">
+                    02 / CORE FEATURES
+                </div>
+
+                <div class="section-heading reveal">
+                    <div>
+                        <h2>
+                            從面試互動到<br>
+                            <em>具體改善行動。</em>
+                        </h2>
+                    </div>
+
+                    <p>
+                        不只完成一場面試，更把過程中的回答
+                        轉化為下一次練習的方向。
+                    </p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card feature-large reveal">
+
+                        <div class="feature-top">
+                            <span class="feature-number">01</span>
+                            <span class="feature-icon">◉</span>
+                        </div>
+
+                        <div class="mini-wave"></div>
+
+                        <h3>即時語音面試</h3>
+
+                        <p>
+                            透過麥克風與 AI 面試官即時對話，
+                            顯示雙方逐字稿，並可在繁體中文與英文情境間切換。
+                        </p>
+
+                        <span class="feature-tag">
+                            REAL-TIME VOICE · LIVE CAPTIONS
+                        </span>
+
+                    </article>
+
+                    <article class="feature-card reveal delay-1">
+
+                        <div class="feature-top">
+                            <span class="feature-number">02</span>
+                            <span class="feature-icon">⌘</span>
+                        </div>
+
+                        <div class="mini-profile">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <b>CV</b>
+                        </div>
+
+                        <h3>履歷輔助與延伸提問</h3>
+
+                        <p>
+                            可選擇上傳履歷，AI 依職務需求與回答內容追問，
+                            協助補充做法及成果。
+                        </p>
+
+                        <span class="feature-tag">
+                            CONTEXT-AWARE QUESTIONS
+                        </span>
+
+                    </article>
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-top">
+                            <span class="feature-number">03</span>
+                            <span class="feature-icon">◈</span>
+                        </div>
+
+                        <div class="style-pills">
+                            <i>引導式</i>
+                            <i>嚴謹</i>
+                            <i>專注專業</i>
+                        </div>
+
+                        <h3>面試官風格設定</h3>
+
+                        <p>
+                            企業可依職缺選擇面試官風格與聲音，
+                            建立不同的面試情境。
+                        </p>
+
+                        <span class="feature-tag">
+                            CUSTOM INTERVIEW STYLE
+                        </span>
+
+                    </article>
+
+                    <article class="feature-card feature-large reveal delay-1">
+
+                        <div class="feature-top">
+                            <span class="feature-number">04</span>
+                            <span class="feature-icon">▤</span>
+                        </div>
+
+                        <div class="report-preview">
+
+                            <div class="report-ring">
+                                <b>4</b>
+                                <small>面向</small>
+                            </div>
+
+                            <div class="report-lines">
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                                <i></i>
+                            </div>
+
+                            <div class="report-levels">
+                                <span>發展中</span>
+                                <span>基本達標</span>
+                                <span>穩定展現</span>
+                                <span>明確優勢</span>
+                            </div>
+
+                        </div>
+
+                        <h3>B+ 四面向四級能力報告</h3>
+
+                        <p>
+                            從回答具體度、內容組織、職務匹配及專業深度
+                            四個面向整理能力表現；證據不足時標示「無法判定」。
+                        </p>
+
+                        <span class="feature-tag">
+                            FOUR-DIMENSION ANALYSIS
+                        </span>
+
+                    </article>
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-top">
+                            <span class="feature-number">05</span>
+                            <span class="feature-icon">◎</span>
+                        </div>
+
+                        <div class="timeline-preview">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <h3>逐題分析與證據對照</h3>
+
+                        <p>
+                            提供回答摘要、逐字稿證據、待補充內容與下一步行動，
+                            方便回顧判定依據。
+                        </p>
+
+                        <span class="feature-tag">
+                            TRACEABLE FEEDBACK
+                        </span>
+
+                    </article>
+
+                    <article class="feature-card reveal delay-1">
+
+                        <div class="feature-top">
+                            <span class="feature-number">06</span>
+                            <span class="feature-icon">▷</span>
+                        </div>
+
+                        <div class="video-preview">
+                            <span>▶</span>
+                            <i>00:42</i>
+                            <b>CAPTION SYNC</b>
+                        </div>
+
+                        <h3>面試錄影與回放</h3>
+
+                        <p>
+                            取得裝置授權後，可錄製面試過程並依時間標記對照字幕，
+                            協助使用者回顧。
+                        </p>
+
+                        <span class="feature-tag">
+                            VIDEO REPLAY
+                        </span>
+
+                    </article>
+
+                    <article class="feature-card reveal">
+
+                        <div class="feature-top">
+                            <span class="feature-number">07</span>
+                            <span class="feature-icon">▦</span>
+                        </div>
+
+                        <div class="job-preview">
+                            <span>JOB MANAGEMENT</span>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <h3>企業職缺與報告管理</h3>
+
+                        <p>
+                            求職者可應徵或練習；企業可管理職缺、
+                            並檢視授權報告供招募人員參考。
+                        </p>
+
+                        <span class="feature-tag">
+                            EMPLOYER DASHBOARD
+                        </span>
+
+                    </article>
+
+                    <article class="feature-card reveal delay-1">
+
+                        <div class="feature-top">
+                            <span class="feature-number">08</span>
+                            <span class="feature-icon">⌁</span>
+                        </div>
+
+                        <div class="face-preview">
+                            <span>◌</span>
+                            <i>OPTIONAL EXPERIMENT</i>
+                        </div>
+
+                        <h3>AI 表情觀察輔助</h3>
+
+                        <p>
+                            職缺啟用且求職者另行同意後，描述單張畫面可見動作；結果僅供本人參考。
+                        </p>
+
+                        <span class="feature-tag">
+                            CONSENT-BASED · OPTIONAL
+                        </span>
+
+                    </article>
+
+                </div>
+
+                <p class="section-note">
+                    ※ 表情觀察為選用實驗功能；
+                    不判定自信、緊張或人格，也不作為正式能力評估依據。
+                </p>
+
+            </section>
+
+            <!-- 面試流程 -->
+            <section class="workflow section" id="workflow">
+
+                <div class="section-kicker reveal">03 / HOW IT WORKS</div>
+
+                <div class="section-heading reveal">
+                    <div>
+                        <h2>
+                            一場面試，<br>
+                            <em>四個清楚步驟。</em>
+                        </h2>
+                    </div>
+                    <p>從職缺與履歷背景，到面試後的逐題分析，讓過程與結果都能被回顧。</p>
+                </div>
+
+                <div class="flow-line">
+                    <article class="flow-step reveal">
+                        <div class="flow-index">01</div>
+                        <div class="flow-symbol">▤</div>
+                        <h3>設定面試情境</h3>
+                        <p>選擇職缺、依職缺設定面試風格與題目，可選填履歷作為提問背景。</p>
+                        <small>SETUP</small>
+                    </article>
+                    <article class="flow-step reveal delay-1">
+                        <div class="flow-index">02</div>
+                        <div class="flow-symbol">◉</div>
+                        <h3>進行語音面試</h3>
+                        <p>透過即時語音與 AI 對話，查看候選人與 AI 雙方逐字稿。</p>
+                        <small>INTERVIEW</small>
+                    </article>
+                    <article class="flow-step reveal delay-2">
+                        <div class="flow-index">03</div>
+                        <div class="flow-symbol">⌁</div>
+                        <h3>整理回答證據</h3>
+                        <p>彙整逐字稿與面試紀錄，依回答證據整理分析。</p>
+                        <small>ANALYSIS</small>
+                    </article>
+                    <article class="flow-step reveal delay-3">
+                        <div class="flow-index">04</div>
+                        <div class="flow-symbol">▥</div>
+                        <h3>查看分析報告</h3>
+                        <p>對照能力面向、逐題證據與改善行動，安排後續練習。</p>
+                        <small>REPORT</small>
+                    </article>
+                </div>
+
+            </section>
+
+            <!-- 能力分析 -->
+            <section class="analysis section" id="analysis">
+
+                <div class="section-kicker reveal">
+                    04 / EVIDENCE-BASED ANALYSIS
+                </div>
+
+                <div class="analysis-layout">
+
+                    <div class="analysis-copy reveal">
+
+                        <h2>
+                            看見回答背後，<br>
+                            <em>真正有依據的能力。</em>
+                        </h2>
+
+                        <p>
+                            系統不以單一總分定義求職者，
+                            而是將四個能力面向分開呈現，
+                            並搭配回答證據與待補充資訊，
+                            讓使用者理解本次面試能支持哪些結論。
+                        </p>
+
+                        <div class="analysis-callout">
+                            <span>✳</span>
+
+                            <div>
+                                <b>證據不足，不代表能力不足。</b>
+                                <small>
+                                    當回答內容不足以支持判斷時，
+                                    系統會標示「無法判定」。
+                                </small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="analysis-panel reveal delay-1">
+
+                        <div class="panel-head">
+                            <span>CAPABILITY REPORT</span>
+                            <span class="panel-status">SAMPLE VIEW</span>
+                        </div>
+
+                        <div class="dimension">
+
+                            <div class="dimension-head">
+                                <b>回答具體度與證據</b>
+                                <span>01</span>
+                            </div>
+
+                            <div class="dimension-track">
+                                <i style="width:76%"></i>
+                            </div>
+
+                            <small>
+                                回答是否包含具體情境、行動與成果
+                            </small>
+
+                        </div>
+
+                        <div class="dimension">
+
+                            <div class="dimension-head">
+                                <b>內容組織與可理解性</b>
+                                <span>02</span>
+                            </div>
+
+                            <div class="dimension-track">
+                                <i style="width:88%"></i>
+                            </div>
+
+                            <small>
+                                表達脈絡是否清楚、容易理解
+                            </small>
+
+                        </div>
+
+                        <div class="dimension">
+
+                            <div class="dimension-head">
+                                <b>職務能力匹配</b>
+                                <span>03</span>
+                            </div>
+
+                            <div class="dimension-track">
+                                <i style="width:62%"></i>
+                            </div>
+
+                            <small>
+                                回答內容與職務需求的關聯程度
+                            </small>
+
+                        </div>
+
+                        <div class="dimension">
+
+                            <div class="dimension-head">
+                                <b>專業深度與問題解決</b>
+                                <span>04</span>
+                            </div>
+
+                            <div class="dimension-track">
+                                <i style="width:70%"></i>
+                            </div>
+
+                            <small>
+                                是否展現專業理解與解決問題的方法
+                            </small>
+
+                        </div>
+
+                        <div class="panel-foot">
+
+                            <span>LEVEL GUIDE</span>
+
+                            <div>
+                                <i></i>發展中
+                                <i></i>基本達標
+                                <i></i>穩定展現
+                                <i></i>明確優勢
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="level-strip reveal">
+
+                    <div>
+                        <span>LEVEL 01</span>
+                        <b>發展中</b>
+                    </div>
+
+                    <div>
+                        <span>LEVEL 02</span>
+                        <b>基本達標</b>
+                    </div>
+
+                    <div>
+                        <span>LEVEL 03</span>
+                        <b>穩定展現</b>
+                    </div>
+
+                    <div>
+                        <span>LEVEL 04</span>
+                        <b>明確優勢</b>
+                    </div>
+
+                    <div class="level-unset">
+                        <span>NOT ENOUGH EVIDENCE</span>
+                        <b>無法判定</b>
+                    </div>
+
+                </div>
+
+                <p class="section-note">
+                    上方數值與介面為視覺示意，
+                    非實際使用者評分或正式報告資料。
+                    系統不產生總分或自動錄用建議。
+                </p>
+
+            </section>
+
+            <!-- 系統體驗 -->
+            <section class="experience section" id="experience">
 
                 <div class="experience-bg"></div>
 
@@ -272,7 +756,9 @@
                 </div>
 
             </section>
-<section class="technology section" id="technology">
+
+            <!-- 技術架構 -->
+            <section class="technology section" id="technology">
 
                 <div class="section-kicker reveal">
                     06 / TECHNOLOGY
@@ -354,13 +840,82 @@
                 </div>
 
             </section>
-  </main>
-  <footer class="footer">
-    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI INTERVIEW</small></span></a>
-    <p>看見能力，不只聽見答案。</p>
-    <nav class="footer-nav" aria-label="頁尾導覽"><a href="index.html">專題簡介</a><a href="team.html">組員介紹</a><a href="system01.html">系統首頁</a><a href="system02.html">面試流程</a><a href="system03.html">結果分析</a></nav>
-    <span>© 2026 SHIKISO PROJECT. ALL RIGHTS RESERVED.</span>
-  </footer>
-  <script src="js/script.js"></script>
-</body>
+
+            <!-- 團隊介紹 -->
+            <section class="team section" id="team">
+
+                <div class="section-kicker reveal">
+                    07 / OUR TEAM
+                </div>
+
+                <div class="team-layout">
+
+                    <div class="reveal">
+
+                        <h2>
+                            由團隊一起，<br>
+                            <em>讓想法成為實踐。</em>
+                        </h2>
+
+                        <p>
+                            識相 Shikiso — AI Interview 自動化面試官
+                        </p>
+
+                    </div>
+
+                    <div class="team-card reveal delay-1">
+
+                        <span>PROJECT TEAM</span>
+
+                        <div class="team-names">
+                            <b>巫勝諺</b>
+                            <b>蔡旻瑾</b>
+                            <b>福留大志</b>
+                            <b>林子庭</b>
+                            <b>邱聿岑</b>
+                            <b>邱心姚</b>
+                        </div>
+
+                        <div class="team-divider"></div>
+
+                        <small>
+                            CHUNG YUAN CHRISTIAN UNIVERSITY · INFORMATION MANAGEMENT
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- 頁尾 -->
+        <footer class="footer">
+
+            <a class="brand" href="index.html">
+                <span class="brand-mark">S</span>
+
+                <span>
+                    SHIKISO<span class="brand-dot">.</span>
+                    <small>識相 · AI INTERVIEW</small>
+                </span>
+            </a>
+
+            <p>看見能力，不只聽見答案。</p>
+
+            <nav class="footer-nav" aria-label="頁尾導覽">
+                <a href="index.html">專題簡介</a>
+                <a href="team.html">組員介紹</a>
+                <a href="system01.html">系統首頁</a>
+                <a href="system02.html">面試流程</a>
+                <a href="system03.html">結果分析</a>
+            </nav>
+            <span>© 2026 SHIKISO PROJECT. ALL RIGHTS RESERVED.</span>
+
+        </footer>
+
+        <script src="js/script.js"></script>
+
+    </body>
 </html>

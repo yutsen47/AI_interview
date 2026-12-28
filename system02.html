@@ -26,6 +26,96 @@
   </header>
   <main>
 <section class="page-intro section"><div class="section-kicker reveal">SYSTEM 02 / INTERVIEW</div><div class="section-heading reveal"><div><h1>AI 面試流程與互動功能</h1></div><p>從設定面試情境、進行語音面試，到整理回答證據與查看分析報告。</p></div></section>
+<section class="section showcase-section" id="live-demo">
+    <div class="showcase-browser reveal">
+        <div class="browser-chrome">
+            <div class="browser-dots"><i></i><i></i><i></i></div>
+            <span>SHIKISO / LIVE INTERVIEW</span>
+            <span class="demo-badge">系統介面示意 · 無攝影機或 AI 連線</span>
+        </div>
+        <div class="interview-console">
+            <aside class="console-sidebar interview-sidebar">
+                <div class="console-brand"><span class="brand-mark">S</span><span>面試進行中</span></div>
+                <a class="is-current" href="#live-demo">面試室</a>
+                <a href="#interview-recording">錄影與回放</a>
+                <a href="system03.html#report-preview">面試報告</a>
+                <div class="sidebar-role">SESSION / DEMO</div>
+            </aside>
+            <div class="interview-main">
+                <div class="console-topline">
+                    <div><span class="eyebrow">FORMAL INTERVIEW / DEMO</span><h2>前端工程師 <span class="heading-company">Northstar Digital · 示意職缺</span></h2></div>
+                    <span class="status-pill status-live">● 示意面試中</span>
+                </div>
+                <div class="session-controls" aria-label="面試控制項示意">
+                    <span class="session-progress">面試狀態 <b>進行中（示意）</b></span>
+                    <span class="session-language">面試語言
+                        <button type="button" class="language-button is-active" data-language="zh-TW" aria-pressed="true">繁體中文</button>
+                        <button type="button" class="language-button" data-language="en-US" aria-pressed="false">English</button>
+                    </span>
+                </div>
+                <div class="interview-grid">
+                    <section class="interview-stage" aria-label="面試官與候選人畫面示意">
+                        <div class="interview-stage-head"><span>INTERVIEW ROOM</span><span>示意畫面</span></div>
+                        <div class="video-placeholder candidate-video">
+                            <div class="avatar-placeholder" aria-hidden="true">候</div>
+                            <span class="video-placeholder-label">候選人攝影機畫面位置</span>
+                            <small>此處不存取裝置攝影機</small>
+                        </div>
+                        <div class="ai-interviewer-card">
+                            <div class="ai-avatar"><span></span><span></span><span></span></div>
+                            <div><b>SHIKISO AI 面試官</b><small>Persona 與語音由職缺設定帶入</small></div>
+                            <span class="sound-status">VOICE</span>
+                        </div>
+                        <div class="mock-control-row">
+                            <button type="button" class="media-toggle is-on" data-toggle-state="mic" aria-pressed="true"><span>◉</span><b data-toggle-label="mic">麥克風示意：開啟</b></button>
+                            <button type="button" class="media-toggle is-on" data-toggle-state="camera" aria-pressed="true"><span>▣</span><b data-toggle-label="camera">攝影機示意：開啟</b></button>
+                            <button type="button" class="end-session-button" data-end-session>結束面試（示意）</button>
+                        </div>
+                    </section>
+                    <section class="transcript-console" aria-label="雙方即時逐字稿示意">
+                        <div class="transcript-head"><div><span class="panel-eyebrow">LIVE TRANSCRIPT</span><h3>即時逐字稿</h3></div><span class="status-pill">示意字幕</span></div>
+                        <article class="transcript-turn ai-turn"><div><b>AI 面試官</b><time>00:18</time></div><p data-transcript-ai>可以分享一次你如何和團隊合作，並解決遇到的問題嗎？</p></article>
+                        <article class="transcript-turn candidate-turn"><div><b>候選人</b><time>00:31</time></div><p data-transcript-candidate>我曾在專案中和設計、工程夥伴一起整理需求，再拆分工作項目。</p></article>
+                        <article class="transcript-turn ai-turn"><div><b>AI 面試官</b><time>00:44</time></div><p>當時你負責哪一部分？最後如何確認成果？</p></article>
+                        <div class="transcript-foot">逐字稿依面試語言記錄；英文專有名詞可保留原文。點擊編輯與即時轉寫未連接。</div>
+                    </section>
+                </div>
+                <section class="facial-consent-panel" aria-labelledby="facial-consent-title">
+                    <div class="facial-consent-heading">
+                        <div><span class="panel-eyebrow">CONSENT / OPTIONAL FEATURE</span><h3 id="facial-consent-title">面試前同意與表情觀察選擇</h3></div>
+                        <span class="status-pill">必要同意已完成（流程示意）</span>
+                    </div>
+                    <p>正式面試開始前，候選人需先閱讀並同意面試資料處理；表情觀察是獨立選項，不勾選仍可面試。企業職缺預設關閉，僅在職缺啟用時提供此選項。</p>
+                    <label class="facial-consent-option"><input type="checkbox" data-facial-consent><span><b>我另行同意表情觀察輔助（選填）</b><small>此為啟用職缺下的同意操作示意；目前未勾選，因此不觀察、不取樣。</small></span></label>
+                </section>
+                <section class="facial-demo-panel" aria-labelledby="facial-demo-title">
+                    <div class="facial-demo-top">
+                        <div><span class="panel-eyebrow">OPTIONAL · CANDIDATE ONLY</span><h3 id="facial-demo-title">狀態參考｜表情觀察輔助</h3></div>
+                        <button type="button" class="observation-stop" data-stop-observation aria-pressed="false" disabled>停止觀察（示意）</button>
+                    </div>
+                    <div class="facial-demo-content">
+                        <div class="observation-state is-paused" data-observation-state><span class="live-dot"></span><b data-observation-label>未另行同意，未啟動觀察（示意）</b><small>若職缺啟用且候選人另行同意，面試中鏡頭開啟時約每 5 秒擷取一張縮圖</small></div>
+                        <div class="observation-signals"><span class="panel-eyebrow">可觀察動作類別</span><div class="signal-tags"><span>微笑</span><span>眉頭收緊</span><span>嘴唇抿合</span><span>眼睛閉合</span><span>未見明顯動作</span></div><small>以上為功能可回傳的標籤種類，非本次實際分析結果。</small></div>
+                        <div class="observation-unavailable"><span class="status-pill">暫無法判定</span><small>例如未偵測到臉部、多張臉、畫面品質不足或資料不確定。</small></div>
+                    </div>
+                    <p class="showcase-caption">此面板只呈現候選人端參考狀態。實際功能需職缺啟用、候選人另行同意、面試開始、鏡頭開啟且連線正常；停止、關鏡頭、頁面隱藏或離開會停止取樣。結果不進逐字稿、B+ 報告或企業端，也不保存截圖及結果。此展示不會取樣或連接 GPT Realtime。</p>
+                </section>
+                <div class="session-end-states" aria-label="面試結束流程示意">
+                    <span class="panel-eyebrow">面試結束流程（示意）</span>
+                    <div><span class="end-state" data-end-state="ended">01 結束面試</span><b>→</b><span class="end-state" data-end-state="processing">02 報告處理中</span><b>→</b><span class="end-state" data-end-state="complete">03 面試完成提示</span></div>
+                    <p data-end-message role="status">示意中：面試仍在進行；結束後會依序呈現錄影保存、報告分析與完成提示。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section recording-showcase" id="interview-recording">
+    <div class="section-heading reveal"><div><span class="section-kicker">RECORDING / PLAYBACK</span><h2>錄影回放與字幕<br><em>依時間同步。</em></h2></div><p>面試期間會錄下雙方語音及候選人鏡頭（若授權）；逐字稿保留相對時間，回放時可同步定位字幕與引用證據。</p></div>
+    <div class="playback-console reveal">
+        <div class="playback-screen"><div class="playback-placeholder"><span>▶</span><b>面試錄影回放示意</b><small>非實際影片 · 未載入錄影檔</small></div><div class="playback-caption">字幕示意：選取逐字稿項目後可定位到對應時間。</div></div>
+        <div class="playback-side"><div class="panel-title-row"><div><span class="panel-eyebrow">SYNCED TRANSCRIPT</span><h3>同步字幕示意</h3></div><span class="status-pill">示意資料</span></div><div class="playback-turn"><time>00:18</time><b>AI 面試官</b><span>可以分享一次你如何和團隊合作嗎？</span></div><div class="playback-turn"><time>00:31</time><b>候選人</b><span>我曾和設計、工程夥伴一起整理需求。</span></div><div class="playback-turn"><time>00:44</time><b>AI 面試官</b><span>最後如何確認成果？</span></div></div>
+    </div>
+</section>
 <section class="workflow section" id="workflow">
   <div class="section-kicker reveal">03 / HOW IT WORKS</div>
   <div class="section-heading reveal"><div><h2>一場面試，<br><em>四個清楚步驟。</em></h2></div><p>從職缺與履歷背景，到面試後的逐題分析，讓過程與結果都能被回顧。</p></div>
@@ -268,15 +358,14 @@
                             <i>OPTIONAL EXPERIMENT</i>
                         </div>
 
-                        <h3>表情觀察輔助實驗</h3>
+                        <h3>AI 表情觀察輔助</h3>
 
                         <p>
-                            需企業啟用並取得求職者同意，
-                            結果僅供本人參考，不納入能力報告，也不提供企業。
+                            職缺端預設關閉；企業啟用後仍須求職者另行同意。AI 描述單張畫面中可見的動作，結果僅本人可見。
                         </p>
 
                         <span class="feature-tag">
-                            CONSENT-BASED · OPTIONAL
+                            OPTIONAL · CONSENT · CANDIDATE ONLY
                         </span>
 
                     </article>
@@ -289,6 +378,33 @@
                 </p>
 
             </section>
+<section class="facial-observation section" id="facial-observation">
+    <div class="section-kicker reveal">OPTIONAL / FACIAL OBSERVATION</div>
+    <div class="section-heading reveal">
+        <div>
+            <h2>只描述畫面中<br><em>可觀察到的動作。</em></h2>
+        </div>
+        <p>這項選填實驗功能與正式面試能力評估分開。AI 不從表情推論情緒、自信、緊張、人格或職務能力。</p>
+    </div>
+    <div class="observation-steps">
+        <article class="observation-step reveal">
+            <span>01 / CONSENT</span>
+            <h3>分別取得同意</h3>
+            <p>企業須先在職缺設定啟用，預設為關閉；候選人於面試前另行勾選同意。未勾選仍可正常面試。</p>
+        </article>
+        <article class="observation-step reveal delay-1">
+            <span>02 / CAMERA</span>
+            <h3>鏡頭開啟時取樣</h3>
+            <p>面試開始、攝影機已授權且畫面可用時，約每 5 秒擷取一張縮小的 JPEG 畫面並傳送至 OpenAI GPT Realtime。關閉鏡頭、停止觀察、頁面隱藏或離開時停止取樣。</p>
+        </article>
+        <article class="observation-step reveal delay-2">
+            <span>03 / REFERENCE</span>
+            <h3>顯示輔助描述</h3>
+            <p>獨立文字回覆可描述微笑、眉頭收緊、嘴唇抿合、眼睛閉合等單張畫面可見動作；無法可靠觀察時會顯示暫無法判定。</p>
+        </article>
+    </div>
+    <p class="section-note">實作說明：系統不另存這些截圖或觀察結果；已傳送的影像仍依 OpenAI 適用服務條款與資料政策處理。停止觀察可停止後續取樣，無法撤回已傳送的影像。結果不寫入逐字稿、B+ 報告或企業端。</p>
+</section>
   </main>
   <footer class="footer">
     <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SHIKISO<span class="brand-dot">.</span><small>識相 · AI INTERVIEW</small></span></a>
@@ -297,5 +413,6 @@
     <span>© 2026 SHIKISO PROJECT. ALL RIGHTS RESERVED.</span>
   </footer>
   <script src="js/script.js"></script>
+  <script src="js/showcase.js"></script>
 </body>
 </html>
