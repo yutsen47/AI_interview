@@ -98,3 +98,15 @@ if (glow && !reduceMotion && window.matchMedia('(pointer: fine)').matches) {
         glow.style.setProperty('--y', event.clientY + 'px');
     }, { passive: true });
 }
+
+// Decorative voice waveform.
+const waveform = document.querySelector('.waveform');
+if (waveform) {
+    const heights = [14, 24, 39, 28, 55, 74, 44, 30, 62, 88, 48, 35, 68, 96, 57, 38, 72, 49, 28, 61, 83, 43, 25, 54, 34, 18];
+    heights.forEach((height, index) => {
+        const bar = document.createElement('i');
+        bar.style.setProperty('--h', `${height}px`);
+        bar.style.setProperty('--d', `${index * 35}ms`);
+        waveform.appendChild(bar);
+    });
+}
